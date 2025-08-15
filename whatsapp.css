@@ -3,6 +3,7 @@
   margin: 0;
   box-sizing: border-box;
   color: #303030;
+  font-family: varial,sans-serif;
 }
 
 ::-webkit-scrollbar {
@@ -213,8 +214,8 @@ h4 {
 
 .message-footer img {
   flex: 1;
-  width: 22px;
-  height: 22px;
+  width: 25px;
+  height: 25px;
   opacity: 0.4;
 }
 
