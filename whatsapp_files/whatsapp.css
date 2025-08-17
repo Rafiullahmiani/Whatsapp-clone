@@ -182,7 +182,7 @@ h4 {
   background-position: center;
   height: calc(100vh - 120px);
   padding: 20px 80px;
-  overflow-y: scroll;
+  overflow-y: auto;
 }
 
 .chat-message {
